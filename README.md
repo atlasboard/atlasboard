@@ -1,6 +1,6 @@
 ### ATLAS · things to build on Robinhood Chain
 
-16 tools for AI agents, payments and privacy on Robinhood Chain mainnet, one page each. All of them work right on the page, from Memory (an encrypted memory vault on your device) to x402 payments and an MCP connector.
+16 tools for trading, liquidity, AI agents and payments on Robinhood Chain mainnet, one page each. All of them work right on the page: Protocol (swap, pools, create a pool, positions), MCP, Model, Console, Memory, x402 and more.
 
 - Site: [atlasboard.dev](https://atlasboard.dev)
 - Code: [atlasboard.github.io](https://github.com/atlasboard/atlasboard.github.io)
