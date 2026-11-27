@@ -5,6 +5,7 @@
 - Site: [atlasboard.dev](https://atlasboard.dev)
 - Code: [atlasboard.github.io](https://github.com/atlasboard/atlasboard.github.io)
 - MCP: [atlas-mcp](https://github.com/atlasboard/atlas-mcp) · `npx -y github:atlasboard/atlas-mcp`
+- X: [@atlasboard_](https://x.com/atlasboard_)
 - Contact: hello@atlasboard.dev
 
 Read only by default. Anything that sends money is simulated first and signed in your own wallet. ATLAS never holds funds or keys.
